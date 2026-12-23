@@ -20,10 +20,10 @@ Discovering things & building Android apps, extensions, and AI-powered tools.
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=RustyBEAST1&show_icons=true&theme=tokyonight&hide_border=true" alt="RustyBEAST1's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RustyBEAST1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=RustyBEAST1&show_icons=true&theme=onedark&hide_border=true" alt="RustyBEAST1's GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RustyBEAST1&layout=compact&theme=onedark&hide_border=true" alt="Top Languages" height="165" />
 </p>
 
 <p align="left">
-  <img src="https://streak-stats.demolab.com/?user=RustyBEAST1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=RustyBEAST1&theme=onedark&hide_border=true" alt="GitHub Streak" />
 </p>
